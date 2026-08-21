@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Super Nails 2 | Las Vegas</title>
+<style>
+  :root{--pink:#d96b93;--rose:#8f3f5e;--cream:#fff8f5;--dark:#34252b}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--dark);background:var(--cream)}
+  header{position:sticky;top:0;z-index:5;background:rgba(255,248,245,.96);backdrop-filter:blur(8px);border-bottom:1px solid #efdde3}
+  nav{max-width:1100px;margin:auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+  .logo{font-weight:900;letter-spacing:1px;color:var(--rose);font-size:20px}
+  nav a{color:var(--dark);text-decoration:none;margin-left:18px;font-weight:700;font-size:14px}
+  .hero{padding:90px 20px 80px;text-align:center;background:linear-gradient(135deg,#fff8f5,#f9dce6)}
+  .hero h1{font-size:clamp(42px,8vw,76px);margin:0 0 12px;color:var(--rose)}
+  .hero p{font-size:20px;margin:0 auto 28px;max-width:650px}
+  .buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 22px;border-radius:999px;text-decoration:none;font-weight:800}
+  .primary{background:var(--rose);color:white}
+  .secondary{border:2px solid var(--rose);color:var(--rose)}
+  section{max-width:1100px;margin:auto;padding:70px 20px}
+  h2{text-align:center;color:var(--rose);font-size:34px;margin:0 0 35px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .card{background:white;padding:28px;border-radius:22px;box-shadow:0 8px 30px rgba(100,50,70,.08);text-align:center}
+  .icon{font-size:42px}
+  .card h3{margin:12px 0 8px}
+  .card p{color:#6e5d63;line-height:1.6}
+  .price{color:var(--rose);font-weight:800}
+  .info{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .panel{background:white;border-radius:22px;padding:28px;box-shadow:0 8px 30px rgba(100,50,70,.08)}
+  .panel h3{color:var(--rose)}
+  .hours{display:grid;grid-template-columns:1fr auto;gap:10px}
+  .hours div{padding:5px 0;border-bottom:1px solid #f0e4e8}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .photo{min-height:180px;border-radius:20px;background:linear-gradient(135deg,#f3b7ca,#fff);display:flex;align-items:center;justify-content:center;font-size:48px}
+  footer{text-align:center;padding:35px 20px;background:#34252b;color:white}
+  footer a{color:white}
+  @media(max-width:700px){nav a{display:none}.info{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <div class="logo">SUPER NAILS 2 💅</div>
+    <div>
+      <a href="#services">Services</a>
+      <a href="#hours">Hours</a>
+      <a href="#location">Location</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <h1>Super Nails 2</h1>
+  <p>Beautiful nails. Relaxing pedicures. A fresh look you’ll love.</p>
+  <div class="buttons">
+    <a class="btn primary" href="tel:+17025348097">📞 Call Now</a>
+    <a class="btn secondary" target="_blank" href="https://maps.app.goo.gl/4b2DtFWiHUfEW3ka8">📍 Get Directions</a>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Service Menu</h2>
+  <div class="cards">
+    <div class="card"><div class="icon">💅</div><h3>Acrylic Full Set</h3>
+      <p>Acrylic Full Set <strong>$45</strong><br>
+      Solid (Single Color) <strong>$25</strong><br>
+      French Tip <strong>$45</strong><br>
+      Pink &amp; White <strong>$65</strong><br>
+      Seashell / Glitter Powder <strong>$65</strong><br>
+      Gel cost additional <strong>$15</strong><br>
+      Hard Gel <strong>$65</strong><br>
+      Hard Gel Fill <strong>$50</strong></p>
+    </div>
+
+    <div class="card"><div class="icon">✨</div><h3>Acrylic Re-Fill</h3>
+      <p>Solid (Single Color) <strong>$40+</strong><br>
+      Pink Fill <strong>$45</strong><br>
+      Back Fill (Pink &amp; White) <strong>$60</strong><br>
+      Gel cost additional <strong>$25</strong></p>
+    </div>
+
+    <div class="card"><div class="icon">🌸</div><h3>Full Manicure</h3>
+      <p>Solid (Single Color) <strong>$30</strong><br>
+      Manicure w/ Color Gel <strong>$45</strong><br>
+      French Tip <strong>$45</strong><br>
+      American Polish cost additional <strong>$10</strong></p>
+    </div>
+
+    <div class="card"><div class="icon">🦶</div><h3>Pedicure</h3>
+      <p>Spa Pedicure <strong>$40+</strong><br>
+      Relaxed Pedicure <strong>$70</strong><br>
+      Manicure &amp; Pedicure <strong>$70</strong><br>
+      French Tip cost additional <strong>$10</strong><br>
+      Men Pedicure <strong>$45</strong></p>
+    </div>
+
+    <div class="card"><div class="icon">💎</div><h3>Nail Designs</h3>
+      <p>Full Set (Single Design) <strong>$30+</strong><br>
+      Full Set (Multiple Designs) <strong>$30+</strong><br>
+      Two Fingers / Toes <strong>$10+</strong></p>
+    </div>
+
+    <div class="card"><div class="icon">🧼</div><h3>Take Off</h3>
+      <p>Cut Down <strong>$15</strong><br>
+      Take-Off <strong>$25</strong><br>
+      Take-Off &amp; Polish <strong>$40+</strong><br>
+      Take-Off &amp; Gel Color <strong>$50</strong></p>
+    </div>
+
+    <div class="card"><div class="icon">🎨</div><h3>Color Change</h3>
+      <p>Color Manicure <strong>$35+</strong><br>
+      French Tip <strong>$40</strong><br>
+      Color Pedicure <strong>$35</strong><br>
+      French Tip <strong>$40</strong><br>
+      Multiple Colors additional <strong>$10</strong></p>
+    </div>
+
+    <div class="card"><div class="icon">🌿</div><h3>Waxing</h3>
+      <p>Eyebrows <strong>$15</strong><br>
+      Upper Lip <strong>$10</strong><br>
+      Chin <strong>$15+</strong><br>
+      Sideburns <strong>$20</strong><br>
+      Full Face <strong>$45</strong><br>
+      Underarms <strong>$30</strong><br>
+      Full Arms <strong>$50</strong><br>
+      Half-Legs <strong>$50</strong><br>
+      Full-Legs <strong>$80</strong><br>
+      Basic Bikini <strong>$60+</strong><br>
+      Brazilian <strong>$80+</strong></p>
+    </div>
+
+    <div class="card"><div class="icon">💖</div><h3>Other Services</h3>
+      <p>Ear Candling <strong>$50</strong><br>
+      Facial <strong>$70</strong></p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <div class="photo">💅</div><div class="photo">✨</div><div class="photo">🌸</div>
+    <div class="photo">💎</div><div class="photo">🦶</div><div class="photo">💕</div>
+  </div>
+  <p style="text-align:center;color:#765f68">Salon photos can be added here when you have pictures you want to use.</p>
+</section>
+
+<section id="hours">
+  <h2>Visit Us</h2>
+  <div class="info">
+    <div class="panel">
+      <h3>📍 Location</h3>
+      <p><strong>Super Nails 2</strong><br>85 N Nellis Blvd<br>Las Vegas, NV 89110</p>
+      <p><strong>Phone:</strong> <a href="tel:+17025348097">(702) 534-8097</a></p>
+      <a class="btn primary" target="_blank" href="https://maps.app.goo.gl/4b2DtFWiHUfEW3ka8">Open Google Maps</a>
+    </div>
+    <div class="panel">
+      <h3>🕐 Hours</h3>
+      <div class="hours">
+        <div>Monday</div><div>10 AM – 7 PM</div>
+        <div>Tuesday</div><div>10 AM – 7 PM</div>
+        <div>Wednesday</div><div>10 AM – 7 PM</div>
+        <div>Thursday</div><div>10 AM – 7 PM</div>
+        <div>Friday</div><div>10 AM – 7 PM</div>
+        <div>Saturday</div><div>10 AM – 7 PM</div>
+        <div>Sunday</div><div>10 AM – 5 PM</div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>SUPER NAILS 2 💅</strong>
+  <p>85 N Nellis Blvd • Las Vegas, NV 89110</p>
+  <a href="tel:+17025348097">(702) 534-8097</a>
+</footer>
+</body>
+</html>
